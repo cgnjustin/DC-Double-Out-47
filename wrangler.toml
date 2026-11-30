@@ -1,0 +1,7 @@
+name = "dc-double-out-47"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dc-double-out-47"
+database_id = "HIER_D1_DATABASE_ID_EINTRAGEN"
